@@ -1,0 +1,13 @@
+{
+  "output_languages": [
+    {
+      "value": "English",
+      "label": "English"
+    },
+    {
+      "value": "Czech",
+      "label": "Czech"
+    }
+  ],
+  "default_output_language": "English"
+}
